@@ -73,6 +73,8 @@ Implementation references: [data stores](../server/store.js), [booking rules](..
 
 ## UI/UX design
 
+[Figma design file](https://www.figma.com/design/EoPrrKefO8mTvoORJWtEHq) · Five editable screens from the original design: home and search, provider profile, mobile booking, provider dashboard, and admin dashboard. The demo video shows the implemented release.
+
 | Role | Main journey | Interface decisions |
 | --- | --- | --- |
 | Patient | Home → Find care → Provider profile → Visit details → My bookings | Service, city and rating filters first. Service-specific price and available time before address and notes. Status filters and completed-visit reviews in one workspace |
